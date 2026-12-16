@@ -1,6 +1,6 @@
 # Breast Cancer Diagnosis: Decision Tree vs KNN
 
-**Made by:** N. Sravya
+**Made by:** Namburu Sravya
 
 ## Overview
 This project classifies breast tumours as benign (B) or malignant (M) and compares two models: a Decision Tree and K-Nearest Neighbours (KNN).
